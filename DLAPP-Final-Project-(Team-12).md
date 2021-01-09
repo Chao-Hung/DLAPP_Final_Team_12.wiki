@@ -7,9 +7,11 @@ Because the Model file is too big to upload on GitHub, please get the Model file
 
 After getting the code (from this git) and model, you could direct put your files (videos or images are allowed) in a folder,
 then execute command below:
+
 `python detect.py --cfg cfg\yolov3_ori_final.cfg --source [your_vedio_or_image] --names data\final.names --weights [model_get_from_google_drive]`
 
 An Example shows below:
+
 `python detect.py --cfg cfg\yolov3_ori_final.cfg --source original_video_final --names data\final.names --weights final_model\best.pt`
 
 For the example in the download file, it will tag object with Recyclable / Non-Recyclable / Valuables.
